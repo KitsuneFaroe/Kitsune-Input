@@ -41,7 +41,7 @@ if(mouse_check_button_pressed(mb_any)){
 		if(axis == -1){
 			struct[$ hash][index] = [input_gamepad, _gamepad_pressed]
 		}else{
-			var og_input = struct.name[index]
+			var og_input = struct[$ hash][index]
 			var _keys = [-1, -1]
 			if(og_input[0] == input_axis_gamepad_button) _keys = og_input[1][1];
 			_keys[axis] = _gamepad_pressed[1]

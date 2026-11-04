@@ -31,7 +31,10 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":null,
+  "spriteId":{
+    "name":"Sprite1_foot",
+    "path":"sprites/Sprite1_foot/Sprite1_foot.yy",
+  },
   "spriteMaskId":null,
   "visible":true,
 }

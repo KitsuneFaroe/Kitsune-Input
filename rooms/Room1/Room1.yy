@@ -7,7 +7,6 @@
   "inheritLayers":false,
   "instanceCreationOrder":[
     {"name":"inst_1BAF4985","path":"rooms/Room1/Room1.yy",},
-    {"name":"inst_1A69B777","path":"rooms/Room1/Room1.yy",},
     {"name":"inst_413924BF","path":"rooms/Room1/Room1.yy",},
     {"name":"inst_57DF80C2","path":"rooms/Room1/Room1.yy",},
     {"name":"inst_6CB6BA4D","path":"rooms/Room1/Room1.yy",},
@@ -17,7 +16,6 @@
   "layers":[
     {"$GMRInstanceLayer":"","%Name":"Instances","depth":0,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
         {"$GMRInstance":"v4","%Name":"inst_1BAF4985","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":true,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_1BAF4985","objectId":{"name":"o_InputRecorder","path":"objects/o_InputRecorder/o_InputRecorder.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":288.0,"y":224.0,},
-        {"$GMRInstance":"v4","%Name":"inst_1A69B777","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":true,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_1A69B777","objectId":{"name":"Object5","path":"objects/Object5/Object5.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":480.0,"y":224.0,},
         {"$GMRInstance":"v4","%Name":"inst_413924BF","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_413924BF","objectId":{"name":"o_InputChange","path":"objects/o_InputChange/o_InputChange.yy",},"properties":[
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"o_InputChange","path":"objects/o_InputChange/o_InputChange.yy",},"propertyId":{"name":"instance","path":"objects/o_InputChange/o_InputChange.yy",},"resource":{"name":"Input","path":"objects/Input/Input.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"Input",},
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"o_InputChange","path":"objects/o_InputChange/o_InputChange.yy",},"propertyId":{"name":"name","path":"objects/o_InputChange/o_InputChange.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"\"input\"",},

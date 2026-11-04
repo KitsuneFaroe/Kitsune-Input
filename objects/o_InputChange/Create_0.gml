@@ -20,8 +20,7 @@ if(axis == -1){
 
 refresh = function(){
 	input = instance[$ name][index];
-	input_draw = input_get_draw(input)
-	input_draw[1] = array_concat([x, y, 1, 1], input_draw[1])
+	input_draw = input_get_draw(input[0])
 }
 refresh()
 

@@ -10,7 +10,7 @@ if(not drag){
 		i++
 	}
 	if(i == 4){
-		device_index == -1
+		device_index = -1
 		if(val > 0) val = -1 else val = 0;
 	}
 	
